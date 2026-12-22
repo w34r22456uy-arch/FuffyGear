@@ -1,0 +1,15 @@
+name: FuffyGear
+version: 1.0.0
+main: com.fuffy.fuffygear.FuffyGear
+api-version: '26.4.1'
+author: Fuffy
+description: Custom gear with armor abilities and custom weapons/tools.
+commands:
+  fuffygear:
+    description: Give and list FuffyGear items.
+    usage: /fuffygear <give|list|help>
+    aliases: [fg]
+permissions:
+  fuffygear.admin:
+    description: Allows giving custom FuffyGear items.
+    default: op
